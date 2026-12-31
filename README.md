@@ -1,74 +1,101 @@
-# Personalized Entertainment Recommendation
+Personalized Entertainment Recommendation System
 
-A machine-learning recommender for discovering movies and TV series based on taste, favorite titles, genres, and preferences.
+An ML-powered recommendation platform for personalized movie and TV series discovery.
 
-**Status:** Work in progress.
+<kbd>Python</kbd> <kbd>Machine Learning</kbd> <kbd>Recommendation System</kbd> <kbd>TMDB API</kbd>
 
-## Objectives
-- Build a reproducible data pipeline for title metadata and user ratings.
-- Establish a popularity-based baseline.
-- Develop content-based, collaborative, and hybrid recommenders.
-- Evaluate top-K quality, catalog coverage, and diversity.
-- Deliver an interactive Streamlit demo.
+«🚧 WORK IN PROGRESS
 
-## Planned methods
-1. Popularity ranking with Bayesian weighted rating.
-2. Content-based filtering using TF-IDF and cosine similarity.
-3. Collaborative filtering using nearest neighbors or matrix factorization.
-4. Hybrid ranking with cold-start fallbacks.
+This project is currently under development. Features, recommendation models, and application architecture are subject to improvement.»
 
-Bayesian weighted rating:
-WR = (v / (v + m)) * R + (m / (v + m)) * C
+1. Business Problem
 
-R = title mean rating; v = number of ratings; C = global mean; m = minimum-vote threshold.
+With thousands of movies and TV series available across multiple streaming platforms, users often experience difficulty finding content that matches their interests and preferences.
 
-## Data sources
-- MovieLens: https://grouplens.org/datasets/movielens/ — user-item ratings.
-- TMDB API: https://developer.themoviedb.org/docs — movie/TV metadata and posters.
-- IMDb datasets: https://developer.imdb.com/non-commercial-datasets/ — aggregate ratings and vote counts.
-- JustWatch: https://www.justwatch.com/ — potential streaming availability enrichment; verify access and terms first.
+This creates decision fatigue, reduces content discovery efficiency, and potentially impacts user engagement and retention.
 
-Document source, version, download date, and usage terms. Do not commit API keys or private data.
+Additionally, users may struggle to identify which streaming platforms provide access to their preferred movies and TV series.
 
-## Tech stack
-Python, pandas, NumPy, scikit-learn, SciPy, Jupyter, Streamlit, pytest. Docker may be added for deployment.
+2. Project Objectives
 
-## Repository structure
-    app/                 Streamlit application
-    data/                Local datasets (not committed)
-      raw/
-      processed/
-    docs/                Methodology and architecture
-    models/              Local model artifacts (not committed)
-    notebooks/           Exploration and experiments
-    src/recommendation/  Reusable recommendation logic
-    tests/               Unit tests
+This project aims to develop a personalized entertainment recommendation system that:
 
-## Getting started
-Python 3.10+ recommended.
+- Recommends movies and TV series based on individual user preferences.
+- Implements multiple recommendation approaches, including Popularity-Based, Content-Based, and Collaborative Filtering.
+- Develops a Hybrid Recommendation System to improve recommendation relevance.
+- Provides rating-based rankings using Bayesian Weighted Rating.
+- Integrates streaming availability information across platforms.
+- Evaluates recommendation performance using relevant ranking metrics.
 
-    git clone https://github.com/putrimd/personalized-entertainment-recommendation.git
-    cd personalized-entertainment-recommendation
-    python -m venv .venv
+Expected Business Impact:
 
-Activate the environment, then install and run:
+- Improve user engagement and retention.
+- Reduce decision fatigue in entertainment discovery.
+- Enable personalized marketing opportunities.
+- Create potential partnership and affiliate opportunities with streaming platforms.
+- Generate insights into entertainment preferences and trends.
 
-    pip install -r requirements.txt
-    streamlit run app/main.py
+3. Dataset
 
-Copy .env.example to .env if API credentials are needed.
+Dataset| Purpose| Source
+MovieLens| User ratings and interactions| "GroupLens" (https://grouplens.org/datasets/movielens/)
+TMDB API| Movie and TV series metadata| "TMDB" (https://developer.themoviedb.org/docs)
+IMDb Datasets| Ratings and vote counts| "IMDb" (https://developer.imdb.com/non-commercial-datasets/)
+Netflix Top 10| Streaming popularity trends| "Netflix" (https://www.netflix.com/tudum/top10)
 
-## Progress
-- [x] Initialize repository scaffold and baseline function
-- [ ] Download and document MovieLens data
-- [ ] Explore data quality and rating distributions
-- [ ] Evaluate popularity baseline
-- [ ] Build content-based recommender
-- [ ] Build collaborative recommender
-- [ ] Develop hybrid ranking and cold-start handling
-- [ ] Build and deploy interactive demo
+Key data features:
 
-See docs/methodology.md and docs/architecture.md.
+- User ID and Movie ID
+- User ratings and rating counts
+- Movie and TV series titles
+- Genres and keywords
+- Overview and release year
+- Popularity scores
+- Streaming platform availability
 
-## License
-No license has been selected yet. Do not assume reuse permission until one is added.
+Note: Dataset availability, licensing, and API access restrictions will be considered during development.
+
+4. Tech Stack
+
+Category| Tools
+Programming| Python
+Data Processing| Pandas, NumPy
+Data Visualization| Matplotlib, Seaborn
+Machine Learning| Scikit-learn
+Recommendation Algorithms| TF-IDF, Cosine Similarity, KNN, SVD
+Data Sources| MovieLens, TMDB API
+Database| PostgreSQL
+Backend| FastAPI
+Frontend| Streamlit
+Deployment| Docker, Cloud Platform
+Version Control| Git, GitHub
+
+5. References
+
+1. "MovieLens Dataset – GroupLens Research" (https://grouplens.org/datasets/movielens/)
+2. "TMDB API Documentation" (https://developer.themoviedb.org/docs)
+3. "IMDb Non-Commercial Datasets" (https://developer.imdb.com/non-commercial-datasets/)
+4. "Netflix Top 10" (https://www.netflix.com/tudum/top10)
+5. Ricci, F., Rokach, L., & Shapira, B. – Recommender Systems Handbook.
+
+6. Work Progress
+
+- [ ] Data collection from MovieLens and TMDB.
+- [ ] Data cleaning and preprocessing.
+- [ ] Exploratory Data Analysis (EDA).
+- [ ] Popularity-Based Recommendation.
+- [ ] Bayesian Weighted Rating implementation.
+- [ ] Content-Based Filtering.
+- [ ] Collaborative Filtering.
+- [ ] Hybrid Recommendation System.
+- [ ] Model evaluation and comparison.
+- [ ] Streaming platform availability integration.
+- [ ] Backend API development.
+- [ ] Interactive application development.
+- [ ] Dockerization and deployment.
+
+---
+
+Project Status: Work in Progress
+
+Goal: Building an end-to-end personalized entertainment recommendation platform using Machine Learning.
