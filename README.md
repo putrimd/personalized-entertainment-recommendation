@@ -37,11 +37,13 @@ Expected Business Impact:
 
 3. Dataset
 
-Dataset| Purpose| Source
-MovieLens| User ratings and interactions| "GroupLens" (https://grouplens.org/datasets/movielens/)
-TMDB API| Movie and TV series metadata| "TMDB" (https://developer.themoviedb.org/docs)
-IMDb Datasets| Ratings and vote counts| "IMDb" (https://developer.imdb.com/non-commercial-datasets/)
-Netflix Top 10| Streaming popularity trends| "Netflix" (https://www.netflix.com/tudum/top10)
+| Dataset | Purpose | Source |
+| :--- | :--- | :--- |
+| MovieLens | User ratings and interactions | [GroupLens](https://grouplens.org/datasets/movielens/) |
+| TMDB API | Movie and TV series metadata | [TMDB](https://developer.themoviedb.org/docs) |
+| IMDb Datasets | Ratings and vote counts | [IMDb](https://developer.imdb.com/non-commercial-datasets/) |
+| Netflix Top 10 | Streaming popularity trends | [Netflix](https://www.netflix.com/tudum/top10) |
+
 
 Key data features:
 
