@@ -8,7 +8,7 @@ An ML-powered recommendation platform for personalized movie and TV series disco
 
 This project is currently under development. Features, recommendation models, and application architecture are subject to improvement.»
 
-1. Business Problem
+## 1. Business Problem
 
 With thousands of movies and TV series available across multiple streaming platforms, users often experience difficulty finding content that matches their interests and preferences.
 
@@ -16,7 +16,7 @@ This creates decision fatigue, reduces content discovery efficiency, and potenti
 
 Additionally, users may struggle to identify which streaming platforms provide access to their preferred movies and TV series.
 
-2. Project Objectives
+## 2. Project Objectives
 
 This project aims to develop a personalized entertainment recommendation system that:
 
@@ -27,7 +27,7 @@ This project aims to develop a personalized entertainment recommendation system 
 - Integrates streaming availability information across platforms.
 - Evaluates recommendation performance using relevant ranking metrics.
 
-Expected Business Impact:
+### Expected Business Impact:
 
 - Improve user engagement and retention.
 - Reduce decision fatigue in entertainment discovery.
@@ -35,7 +35,7 @@ Expected Business Impact:
 - Create potential partnership and affiliate opportunities with streaming platforms.
 - Generate insights into entertainment preferences and trends.
 
-3. Dataset
+## 3. Dataset
 
 | Dataset | Purpose | Source |
 | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ Expected Business Impact:
 | Netflix Top 10 | Streaming popularity trends | [Netflix](https://www.netflix.com/tudum/top10) |
 
 
-Key data features:
+### Key data features:
 
 - User ID and Movie ID
 - User ratings and rating counts
@@ -57,22 +57,24 @@ Key data features:
 
 Note: Dataset availability, licensing, and API access restrictions will be considered during development.
 
-4. Tech Stack
+## 4. Tech Stack
 
-Category| Tools
-Programming| Python
-Data Processing| Pandas, NumPy
-Data Visualization| Matplotlib, Seaborn
-Machine Learning| Scikit-learn
-Recommendation Algorithms| TF-IDF, Cosine Similarity, KNN, SVD
-Data Sources| MovieLens, TMDB API
-Database| PostgreSQL
-Backend| FastAPI
-Frontend| Streamlit
-Deployment| Docker, Cloud Platform
-Version Control| Git, GitHub
+| Category | Tools |
+| :--- | :--- |
+| Programming | Python |
+| Data Processing | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| Recommendation Algorithms | TF-IDF, Cosine Similarity, KNN, SVD |
+| Data Sources | MovieLens, TMDB API |
+| Database | PostgreSQL |
+| Backend | FastAPI |
+| Frontend | Streamlit |
+| Deployment | Docker, Cloud Platform |
+| Version Control | Git, GitHub |
 
-5. References
+
+## 5. References
 
 1. "MovieLens Dataset – GroupLens Research" (https://grouplens.org/datasets/movielens/)
 2. "TMDB API Documentation" (https://developer.themoviedb.org/docs)
@@ -80,7 +82,7 @@ Version Control| Git, GitHub
 4. "Netflix Top 10" (https://www.netflix.com/tudum/top10)
 5. Ricci, F., Rokach, L., & Shapira, B. – Recommender Systems Handbook.
 
-6. Work Progress
+## 6. Work Progress
 
 - [ ] Data collection from MovieLens and TMDB.
 - [ ] Data cleaning and preprocessing.
