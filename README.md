@@ -1,4 +1,4 @@
-Personalized Entertainment Recommendation System
+# Personalized Entertainment Recommendation System
 
 An ML-powered recommendation platform for personalized movie and TV series discovery.
 
